@@ -6,6 +6,8 @@ This repository includes modified agent prompts derived from third-party open-so
 
 - **Hunter** (`capybearista/hunter`): adapted from Cole Medin's [Archon `silent-failure-hunter`](https://github.com/coleam00/Archon/blob/7c9c95b2913fa69e04a5383e57218a4859478be/.claude/agents/silent-failure-hunter.md).
 - **Proctor** (`capybearista/proctor`): adapted from Cole Medin's [Archon `pr-test-analyzer`](https://github.com/coleam00/Archon/blob/7c9c95b2913fa69e04a5383e57218a4859478be/.claude/agents/pr-test-analyzer.md).
+- **Mesugaki** (`bacondroid/mesugaki`): persona adapted from the X post ["Mesugaki Driven Development"](https://x.com/saltyAom/status/2129199877699887604) by `@saltyAom`, with tone notes from the Grokipedia article ["Mesugaki"](https://grokipedia.com/page/Mesugaki), voice idioms from the author's in-action screenshots ([personalization post](https://x.com/saltyAom/status/2034955686724116517)) and character-prompt craft ([`saltyaom/dorothy`](https://github.com/saltyaom/dorothy)). These are public web sources with no stated open-source license; the adaptation is maintained by `BaconDroid` and is not affiliated with or endorsed by the original authors.
+- **Mesugaki avatar** (`bacondroid/mesugaki@1.0.0/avatar.webp`): a center-cropped derivative of `mesugaki.com/brats.jpg`, a third-party illustration with no stated license. No license is claimed or held over it by this publisher, and it is excluded from the manifest's MIT grant, which covers only the original package content.
 
 These are attribution references to pinned upstream source snapshots; they do not identify the exact revision from which each local adaptation was first developed. These adaptations are maintained by `capyBearista`.
 
