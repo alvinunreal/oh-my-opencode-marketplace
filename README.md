@@ -195,6 +195,19 @@ For Principal, explicitly configure a frontier/premium reasoning model with a
 suitable reasoning budget. Its prompt and routing do not select a stronger model;
 without an override, it uses the session model even when invoked as an escalation.
 
+## Mesugaki
+
+`bacondroid/mesugaki@1.0.0` is a read-only review lane that challenges a
+completed change with the "Mesugaki Driven Development" persona:
+every finding carries file:line evidence or a reproducible failure, hot fixes
+are rejected in favour of the root cause, and nothing is sugar-coated. It
+returns a verdict and never edits files.
+
+The package ships with original marketplace artwork. Persona sources and
+artwork attribution are recorded in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). It inherits the session
+model and includes no skills or MCP dependencies.
+
 ## Local verification
 
 The repository pins Bun `1.3.14`, TypeScript `7.0.2`, and Wrangler `4.131.1`
