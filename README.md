@@ -203,7 +203,8 @@ every finding carries file:line evidence or a reproducible failure, hot fixes
 are rejected in favour of the root cause, and nothing is sugar-coated. It
 returns a verdict and never edits files.
 
-The package ships with artwork credited in
+The package ships with original marketplace artwork. Persona sources and
+artwork attribution are recorded in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). It inherits the session
 model and includes no skills or MCP dependencies.
 
