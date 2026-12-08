@@ -197,7 +197,7 @@ without an override, it uses the session model even when invoked as an escalatio
 
 ## Mesugaki
 
-`bacondroid/mesugaki@1.0.1` is a read-only review lane that challenges a
+`bacondroid/mesugaki@1.0.2` is a read-only review lane that challenges a
 completed change with the "Mesugaki Driven Development" persona:
 every finding carries file:line evidence or a reproducible failure, hot fixes
 are rejected in favour of the root cause, and nothing is sugar-coated. It
