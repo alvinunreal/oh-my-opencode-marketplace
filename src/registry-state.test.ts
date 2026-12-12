@@ -55,6 +55,8 @@ describe('published marketplace state', () => {
       'v3/bacondroid/mesugaki/1.0.0/package.json',
       'v3/bacondroid/mesugaki/1.0.1/avatar.webp',
       'v3/bacondroid/mesugaki/1.0.1/package.json',
+      'v3/bacondroid/mesugaki/1.0.2/avatar.webp',
+      'v3/bacondroid/mesugaki/1.0.2/package.json',
       'v3/capybearista/arbiter/1.0.0/avatar.webp',
       'v3/capybearista/arbiter/1.0.0/package.json',
       'v3/capybearista/arbiter/1.1.0/avatar.webp',
@@ -133,6 +135,8 @@ describe('published marketplace state', () => {
       'bacondroid/mesugaki/1.0.0.webp',
       'bacondroid/mesugaki/1.0.1.json',
       'bacondroid/mesugaki/1.0.1.webp',
+      'bacondroid/mesugaki/1.0.2.json',
+      'bacondroid/mesugaki/1.0.2.webp',
       'capybearista/arbiter/1.0.0.json',
       'capybearista/arbiter/1.0.0.webp',
       'capybearista/arbiter/1.1.0.json',
@@ -161,7 +165,7 @@ describe('published marketplace state', () => {
     expect(v1Index.entries).toEqual([]);
     expect(v2Index.entries).toEqual([]);
     expect(v2Index.retirements).toEqual([]);
-    expect(v3Index.entries).toHaveLength(19);
+    expect(v3Index.entries).toHaveLength(20);
     expect(v3Index.retirements).toEqual([]);
     expect(
       (v3Index.entries as Array<{ id: string }>).map((entry) => entry.id),
@@ -173,6 +177,7 @@ describe('published marketplace state', () => {
       'alvin/paladin',
       'alvin/validator',
       'alvin/validator',
+      'bacondroid/mesugaki',
       'bacondroid/mesugaki',
       'bacondroid/mesugaki',
       'capybearista/arbiter',
