@@ -208,6 +208,22 @@ artwork attribution are recorded in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). It inherits the session
 model and includes no skills or MCP dependencies.
 
+## Loremaster
+
+`hyperpostulate/loremaster@1.0.0` is the reverse-engineering and artifact-lore
+specialist for shipped binaries, Electron/JavaScript apps, archives, firmware,
+Android/JVM/.NET artifacts, browser pages, and recorded traffic. Every
+investigation routes through the `reverse-engineer-anything` skill and the REA
+MCP server, distinguishing observations, inferences, and unknowns and citing
+Evidence IDs, file offsets, hashes, or source locations.
+
+The package declares the `reverse-engineer-anything` skill and the `rea` MCP
+server as dependencies and configures neither; when either is unavailable the
+agent reports the missing prerequisite and stops. It inherits the session model,
+grants read-only repository tools plus bash, and refuses ordinary
+source-repository architecture questions in favour of normal repository tools.
+It ships with original marketplace artwork.
+
 ## Local verification
 
 The repository pins Bun `1.3.14`, TypeScript `7.0.2`, and Wrangler `4.131.1`
