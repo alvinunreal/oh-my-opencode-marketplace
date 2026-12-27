@@ -208,6 +208,26 @@ artwork attribution are recorded in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). It inherits the session
 model and includes no skills or MCP dependencies.
 
+## Loremaster
+
+`hyperpostulate/loremaster@1.0.0` is the reverse-engineering and artifact-lore
+specialist for shipped binaries, Electron/JavaScript apps, archives, firmware,
+Android/JVM/.NET artifacts, browser pages, and recorded traffic. Every
+investigation routes through the `reverse-engineer-anything` skill and the REA
+MCP server, distinguishing observations, inferences, and unknowns and citing
+Evidence IDs, file offsets, hashes, or source locations.
+
+Install the `reverse-engineer-anything` skill and configure the REA MCP server
+as `rea` separately. On OpenCode 2.3, set `"codemode": false` in the existing
+`mcp.servers.rea` entry so its tools are available directly. Loremaster does
+not request the Code Mode `execute` tool. Missing dependencies can prevent
+the agent from starting.
+
+Loremaster inherits the session model and has repository search, read and
+shell access. Use ordinary repository tools for source architecture questions.
+Agent by [hyperpostulate](https://github.com/hyperpostulate), with original
+AI-generated marketplace artwork by Alvin.
+
 ## Local verification
 
 The repository pins Bun `1.3.14`, TypeScript `7.0.2`, and Wrangler `4.131.1`

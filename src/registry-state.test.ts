@@ -73,6 +73,8 @@ describe('published marketplace state', () => {
       'v3/capybearista/proctor/1.0.0/package.json',
       'v3/capybearista/proctor/1.1.0/avatar.webp',
       'v3/capybearista/proctor/1.1.0/package.json',
+      'v3/hyperpostulate/loremaster/1.0.0/avatar.webp',
+      'v3/hyperpostulate/loremaster/1.0.0/package.json',
       'v3/mhenke/principal/1.0.0/avatar.webp',
       'v3/mhenke/principal/1.0.0/package.json',
       'v3/mhenke/skeptic/1.0.0/avatar.webp',
@@ -153,6 +155,8 @@ describe('published marketplace state', () => {
       'capybearista/proctor/1.0.0.webp',
       'capybearista/proctor/1.1.0.json',
       'capybearista/proctor/1.1.0.webp',
+      'hyperpostulate/loremaster/1.0.0.json',
+      'hyperpostulate/loremaster/1.0.0.webp',
       'mhenke/principal/1.0.0.json',
       'mhenke/principal/1.0.0.webp',
       'mhenke/skeptic/1.0.0.json',
@@ -165,7 +169,7 @@ describe('published marketplace state', () => {
     expect(v1Index.entries).toEqual([]);
     expect(v2Index.entries).toEqual([]);
     expect(v2Index.retirements).toEqual([]);
-    expect(v3Index.entries).toHaveLength(20);
+    expect(v3Index.entries).toHaveLength(21);
     expect(v3Index.retirements).toEqual([]);
     expect(
       (v3Index.entries as Array<{ id: string }>).map((entry) => entry.id),
@@ -188,6 +192,7 @@ describe('published marketplace state', () => {
       'capybearista/hunter',
       'capybearista/proctor',
       'capybearista/proctor',
+      'hyperpostulate/loremaster',
       'mhenke/principal',
       'mhenke/skeptic',
     ]);
@@ -206,6 +211,7 @@ describe('published marketplace state', () => {
       { id: 'capybearista/chronicler', state: 'active' },
       { id: 'capybearista/hunter', state: 'active' },
       { id: 'capybearista/proctor', state: 'active' },
+      { id: 'hyperpostulate/loremaster', state: 'active' },
       { id: 'mhenke/principal', state: 'active' },
       { id: 'mhenke/skeptic', state: 'active' },
     ];
