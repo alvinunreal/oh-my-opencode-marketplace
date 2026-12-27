@@ -217,12 +217,16 @@ investigation routes through the `reverse-engineer-anything` skill and the REA
 MCP server, distinguishing observations, inferences, and unknowns and citing
 Evidence IDs, file offsets, hashes, or source locations.
 
-The package declares the `reverse-engineer-anything` skill and the `rea` MCP
-server as dependencies and configures neither; when either is unavailable the
-agent reports the missing prerequisite and stops. It inherits the session model,
-grants read-only repository tools plus bash, and refuses ordinary
-source-repository architecture questions in favour of normal repository tools.
-It ships with original marketplace artwork.
+Install the `reverse-engineer-anything` skill and configure the REA MCP server
+as `rea` separately. On OpenCode 2.3, set `"codemode": false` in the existing
+`mcp.servers.rea` entry so its tools are available directly. Loremaster does
+not request the Code Mode `execute` tool. Missing dependencies can prevent
+the agent from starting.
+
+Loremaster inherits the session model and has repository search, read and
+shell access. Use ordinary repository tools for source architecture questions.
+Agent by [hyperpostulate](https://github.com/hyperpostulate), with original
+AI-generated marketplace artwork by Alvin.
 
 ## Local verification
 
